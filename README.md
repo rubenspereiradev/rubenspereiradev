@@ -33,6 +33,8 @@ Desenvolvedor Backend focado em **Java e Spring Boot**, atuando como voluntário
 | **Controle de Estoque (Despensa) — CEFAK** | Backend de um sistema para controle de estoque e geração de relatórios anuais, integrado à infraestrutura já homologada da instituição. | `Java` `Spring Boot` *(front em Angular)* |
 | **Plataforma de Doação de Roupas — CEFAK** | Backend de uma aplicação no estilo e-commerce voltada para doação de roupas. | `Java` `Spring Boot` *(front em Angular)* |
 
+> *Os repositórios dos projetos acima são privados por questões de segurança, pois a API e os dados da instituição não podem ser expostos publicamente. Caso tenha interesse em conhecer melhor os projetos, sua arquitetura e funcionamento, fique à vontade para entrar em contato.*
+
 ---
 
 ### Contato
