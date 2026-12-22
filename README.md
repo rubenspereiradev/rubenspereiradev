@@ -9,8 +9,8 @@ Desenvolvedor Backend focado em **Java e Spring Boot**, atuando como voluntário
 
 ### 🚀 Sobre mim
 - 🔭 Atuando como **Desenvolvedor Backend (Voluntário)** na instituição **CEFAK**, com **Java** e **Spring Boot**
-- 🖥️ Mantenho um **Homelab** próprio onde pratico deploy, proxy reverso (**Nginx**), monitoramento (**Beszel**) e segurança (**CrowdSec**), atualmente estudando **Cloudflare Tunnel**
-- 🌱 Aprofundando conhecimentos em **Apache Kafka**, **Angular**, **segurança de aplicações** e **sistemas de pagamento**
+- 🖥️ Mantenho um **Homelab** próprio onde pratico deploy, proxy reverso (**Nginx**), monitoramento (**Beszel**), segurança (**CrowdSec**) e automação (**n8n**), atualmente estudando **Cloudflare Tunnel**
+- 🌱 Estudando **testes unitários com Spring Test**, com interesse em avançar também em **Apache Kafka**, **Angular**, **segurança de aplicações** e **sistemas de pagamento**
 - 🐧 Usuário **Linux** no dia a dia
 - 💼 Aberto a oportunidades como **Desenvolvedor Backend (Java / Spring Boot)**, **DevOps** e áreas correlatas de infraestrutura
 
@@ -21,7 +21,7 @@ Desenvolvedor Backend focado em **Java e Spring Boot**, atuando como voluntário
 - **Backend:** Java, Spring Boot, Spring Web, Spring Security, Spring Test, Maven, MapStruct
 - **Banco de Dados & Migrations:** PostgreSQL, MySQL, H2, Liquibase
 - **Frontend (em evolução):** Angular
-- **DevOps, Infra & Segurança:** Docker, Dev Containers, Linux, Nginx, Beszel, CrowdSec, Git, GitHub
+- **DevOps, Infra, Segurança & Automação:** Docker, Dev Containers, Linux, Nginx, Beszel, CrowdSec, n8n, Git, GitHub
 - **Testes de API:** Postman, Insomnia
 
 ---
